@@ -1,0 +1,56 @@
+{
+  "searches": [
+    {
+      "name": "Stanovanja – Ljubljana okolica",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/ljubljana-okolica/stanovanje/?nadst%5B%5D=vsa&nadst%5B%5D=vsa&s=16"
+    },
+    {
+      "name": "Stanovanja – Gorenjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/gorenjska/stanovanje/?nadst%5B%5D=vsa&nadst%5B%5D=vsa&s=16"
+    },
+    {
+      "name": "Stanovanja – Dolenjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/dolenjska/stanovanje/?nadst%5B%5D=vsa&nadst%5B%5D=vsa&s=16"
+    },
+    {
+      "name": "Stanovanja – Savinjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/savinjska/stanovanje/?nadst%5B%5D=vsa&nadst%5B%5D=vsa&s=16"
+    },
+    {
+      "name": "Hiše – Ljubljana okolica",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/ljubljana-okolica/hisa/?s=16"
+    },
+    {
+      "name": "Hiše – Gorenjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/gorenjska/hisa/?s=16"
+    },
+    {
+      "name": "Hiše – Dolenjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/dolenjska/hisa/?s=16"
+    },
+    {
+      "name": "Hiše – Savinjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/savinjska/hisa/?s=16"
+    },
+    {
+      "name": "Zazidljive posesti – Ljubljana okolica",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/ljubljana-okolica/posest/zazidljiva/?s=16"
+    },
+    {
+      "name": "Zazidljive posesti – Gorenjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/gorenjska/posest/zazidljiva/?s=16"
+    },
+    {
+      "name": "Zazidljive posesti – Dolenjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/dolenjska/posest/zazidljiva/?s=16"
+    },
+    {
+      "name": "Zazidljive posesti – Savinjska",
+      "url": "https://www.nepremicnine.net/oglasi-prodaja/savinjska/posest/zazidljiva/?s=16"
+    }
+  ],
+  "delay_seconds": {
+    "min": 2,
+    "max": 5
+  }
+}
