@@ -1,0 +1,57 @@
+name: Preveri nove nepremičnine
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nepremicnine-crawler
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Prevzemi projekt
+        uses: actions/checkout@v4
+
+      - name: Namesti Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Predpomni brskalnik
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-1.52.0
+
+      - name: Namesti odvisnosti in brskalnik
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install-deps chromium
+          python -m playwright install chromium
+
+      - name: Preveri oglase
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+        run: python crawler.py
+
+      - name: Shrani seznam že videnih oglasov
+        run: |
+          if git diff --quiet -- state.json; then
+            echo "Ni sprememb stanja."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git commit -m "Posodobi seznam videnih oglasov"
+          git push
